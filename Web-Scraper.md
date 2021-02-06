@@ -17,7 +17,7 @@ The Reddit API allows you to extract the `comment forest` which the previously l
 * Iterates through the top-level comments and extracts the comment identifier, and body containing text. Returns this in a dict of dicts:
 
 ```
-{
+[
     {
         'comment_id': '12345',
         'comment_text': 'This is the comment text.'
@@ -26,7 +26,7 @@ The Reddit API allows you to extract the `comment forest` which the previously l
         'comment_id': '54321',
         'comment_text': 'This is another comment.'
     },
-}
+]
 ```
 
 ### 3. Check post type
