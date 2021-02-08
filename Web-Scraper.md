@@ -14,7 +14,7 @@ The Reddit API allows you to extract the `comment forest` which the previously l
 
 ### 2. Extract post comment data
 
-* Iterates through the top-level comments and extracts the comment identifier, and body containing text. Returns this in a dict of dicts:
+* Iterates through the top-level comments and extracts the comment identifier, and body containing text. Returns this in a list of dicts:
 
 ```
 [
