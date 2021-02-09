@@ -23,4 +23,3 @@ At this time, we have only added Reddit API functionality into the program using
 
 * [PostgreSQL](https://www.postgresql.org/)
 * [SQLAlchemy](https://www.sqlalchemy.org/)
-SQLALCHEMY
