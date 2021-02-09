@@ -18,3 +18,9 @@ At this time, we have only added Reddit API functionality into the program using
 
 * [PRAW PyPI](https://pypi.org/project/praw/)
 * [PRAW Docs](https://praw.readthedocs.io/en/latest/)
+
+# Database
+
+* [PostgreSQL](https://www.postgresql.org/)
+* [SQLAlchemy](https://www.sqlalchemy.org/)
+SQLALCHEMY
